@@ -5,8 +5,9 @@ import java.sql.SQLException;
 
 import ies.puesto.juegos.repository.entity.JuegoEntity;
 import org.springframework.jdbc.core.RowMapper;
+import org.springframework.stereotype.Component;
 
-
+@Component
 public final class JuegoRowMapper implements RowMapper<JuegoEntity> {
 
     @Override

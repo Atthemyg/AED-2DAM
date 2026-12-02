@@ -80,7 +80,7 @@ public class JuegoJdbcController {
     @PostMapping
     @Operation(summary = "Crear un juego y devolver su ubicación")
     @ApiResponses({
-            @ApiResponse(responseCode = "201", description = "Juego creado; la cabecera Location apunta a su recurso"),
+            @ApiResponse(responseCode = "201", description = "Juego creado"),
             @ApiResponse(responseCode = "400", description = "Cuerpo inválido")
     })
     public ResponseEntity<JuegoResponse> crear(@Valid @RequestBody JuegoRequest request) {
@@ -123,7 +123,7 @@ public class JuegoJdbcController {
     @DeleteMapping("/{id}")
     @Operation(summary = "Eliminar un juego")
     @ApiResponses({
-            @ApiResponse(responseCode = "204", description = "Juego eliminado, sin cuerpo"),
+            @ApiResponse(responseCode = "204", description = "Juego eliminado"),
             @ApiResponse(responseCode = "400", description = "Identificador no positivo"),
             @ApiResponse(responseCode = "404", description = "El juego no existe")
     })
@@ -137,8 +137,6 @@ public class JuegoJdbcController {
         }
         return ResponseEntity.noContent().build();
     }
-
-    // ------------------------------------------------------------ Búsquedas
 
     @GetMapping("/busquedas/por-nombre")
     @Operation(summary = "Buscar juegos por parte del nombre")
