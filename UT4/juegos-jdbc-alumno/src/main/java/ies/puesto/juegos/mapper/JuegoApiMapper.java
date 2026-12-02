@@ -7,20 +7,39 @@ import ies.puesto.juegos.model.DatosJuego;
 import ies.puesto.juegos.model.Juego;
 import ies.puesto.juegos.model.ResumenCategoria;
 
-
+/**
+ * Convierte entre los tipos de la API (JSON) y los del servicio/dominio
+ */
 public final class JuegoApiMapper {
     private JuegoApiMapper() {}
 
     public static DatosJuego toDomain(JuegoRequest request) {
- 
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return new DatosJuego(
+                request.nombre(),
+                request.categoria(),
+                request.precioCentimos(),
+                request.minJugadores(),
+                request.maxJugadores(),
+                request.duracionMinutos()
+        );
     }
 
     public static JuegoResponse toApi(Juego juego) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return new JuegoResponse(
+                juego.getIdentificador(),
+                juego.getTitulo(),
+                juego.getGenero(),
+                juego.getCosteEnCentimos(),
+                juego.getJugadoresMinimos(),
+                juego.getJugadoresMaximos(),
+                juego.getMinutosDePartida()
+        );
     }
 
     public static ResumenCategoriaResponse toApi(ResumenCategoria resumen) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return new ResumenCategoriaResponse(
+                resumen.genero(),
+                resumen.totalJuegos()
+        );
     }
 }

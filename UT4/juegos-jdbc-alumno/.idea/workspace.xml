@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b10122b3-c8e1-4106-bbca-d7b358f6ac63" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/JuegoJdbcController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/JuegoJdbcController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/api/JuegoRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/api/JuegoRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoApiMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoApiMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoDominioMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoDominioMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoEntityMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoEntityMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoRowMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoRowMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/ResumenCategoriaRowMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/ResumenCategoriaRowMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/model/Juego.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/model/Juego.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/JuegoJdbcRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/JuegoJdbcRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/entity/JuegoEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/entity/JuegoEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/service/IJuegoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/service/IJuegoService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/service/JuegoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/service/JuegoService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/JuegosApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/JuegosApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/JuegoJdbcController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/JuegoJdbcController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/JuegoRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/JuegoRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/JuegoResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/JuegoResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/ResumenCategoriaResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/ResumenCategoriaResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoApiMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoApiMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoDominioMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoDominioMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoEntityMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoEntityMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoRowMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoRowMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/ResumenCategoriaRowMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/ResumenCategoriaRowMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/DatosJuego.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/DatosJuego.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/Juego.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/Juego.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/NuevoJuego.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/NuevoJuego.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/ResumenCategoria.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/ResumenCategoria.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/JuegoJdbcRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/JuegoJdbcRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/JuegoRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/JuegoRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/entity/JuegoEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/entity/JuegoEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/service/IJuegoService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/service/IJuegoService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/service/JuegoService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/service/JuegoService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/ies/puesto/juegos/.gitkeep" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3MtEBkbVlz1HHSplaP3oxKVZPnu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b10122b3-c8e1-4106-bbca-d7b358f6ac63" name="Changes" comment="" />
+      <created>1796161344493</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796161344493</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
