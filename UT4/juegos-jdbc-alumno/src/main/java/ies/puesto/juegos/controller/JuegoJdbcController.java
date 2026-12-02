@@ -139,10 +139,10 @@ public class JuegoJdbcController {
     }
 
     @GetMapping("/busquedas/por-nombre")
-    @Operation(summary = "Buscar juegos por parte del nombre")
+    @Operation(summary = "Buscar juegos por nombre")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Juegos cuyo nombre contiene el texto, por nombre e ID; [] si no hay"),
-            @ApiResponse(responseCode = "400", description = "Texto ausente, en blanco o de más de 120 caracteres")
+            @ApiResponse(responseCode = "200", description = "Juegos cuyo nombre contiene el texto; [] si no hay"),
+            @ApiResponse(responseCode = "400", description = "Texto ausente o de más de 120 caracteres")
     })
     public List<JuegoResponse> buscarPorNombre(
             @Parameter(description = "Texto a buscar en cualquier posición del nombre", example = "Bruma")
@@ -156,7 +156,7 @@ public class JuegoJdbcController {
     @GetMapping("/busquedas/por-precio-y-duracion")
     @Operation(summary = "Buscar juegos por intervalo de precio y duración máxima")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Juegos del intervalo (extremos incluidos) y duración <= máxima, por precio e ID; [] si no hay"),
+            @ApiResponse(responseCode = "200", description = "Juegos del intervalo y duración <= máxima"),
             @ApiResponse(responseCode = "400", description = "Parámetros ausentes, fuera de rango o desde > hasta")
     })
     public List<JuegoResponse> buscarPorPrecioYDuracion(
@@ -177,7 +177,7 @@ public class JuegoJdbcController {
     @GetMapping("/busquedas/para-grupo")
     @Operation(summary = "Buscar juegos compatibles con un tamaño de grupo")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Juegos que admiten ese número de jugadores, por duración e ID; [] si no hay"),
+            @ApiResponse(responseCode = "200", description = "Juegos que admiten ese número de jugadores"),
             @ApiResponse(responseCode = "400", description = "Parámetro ausente o fuera de 1 a 20")
     })
     public List<JuegoResponse> buscarParaGrupo(
@@ -191,8 +191,8 @@ public class JuegoJdbcController {
     @GetMapping("/busquedas/mas-corto")
     @Operation(summary = "Encontrar el juego más corto de una categoría")
     @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "Juego más corto de la categoría (menor ID si hay empate)"),
-            @ApiResponse(responseCode = "400", description = "Categoría ausente, en blanco o de más de 60 caracteres"),
+            @ApiResponse(responseCode = "200", description = "Juego más corto de la categoría"),
+            @ApiResponse(responseCode = "400", description = "Categoría ausente o de más de 60 caracteres"),
             @ApiResponse(responseCode = "404", description = "No hay juegos en esa categoría")
     })
     public ResponseEntity<?> buscarMasCortoDeCategoria(

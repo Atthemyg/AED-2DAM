@@ -5,6 +5,7 @@ import ies.puesto.juegos.model.DatosJuego;
 import ies.puesto.juegos.model.Juego;
 import ies.puesto.juegos.model.ResumenCategoria;
 import ies.puesto.juegos.repository.JuegoRepository;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -18,7 +19,7 @@ public class JuegoService implements IJuegoService {
 
     private final JuegoRepository repositorio;
 
-    public JuegoService(JuegoRepository repositorio) {
+    public JuegoService(@Qualifier("juegoJdbcRepository") JuegoRepository repositorio) {
         this.repositorio = repositorio;
     }
 
