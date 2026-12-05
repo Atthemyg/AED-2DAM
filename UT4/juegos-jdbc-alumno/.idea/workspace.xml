@@ -6,7 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="b10122b3-c8e1-4106-bbca-d7b358f6ac63" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/JuegoJdbcController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/JuegoJdbcController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/juegos.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/data/juegos.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoEntityMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoEntityMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoEntityMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoEntityMapper.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +37,7 @@
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/alumno/2DAM-REPOS/AED-2DAM/UT4/practica-peliculas-jdbc&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
 }</component>
