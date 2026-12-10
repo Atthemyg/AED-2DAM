@@ -6,12 +6,13 @@ import ies.puesto.juegos.model.DatosJuego;
 import ies.puesto.juegos.model.Juego;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Repository;
-
+import org.springframework.transaction.annotation.Transactional;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
 @Repository("juegoJpaRepository")
+@Transactional(readOnly = true)
 public class JuegoJpaRepository implements IJuegoRepository {
 
     //@Autowired
@@ -43,24 +44,45 @@ public class JuegoJpaRepository implements IJuegoRepository {
         return Optional.of(juego);
     }
 
+    @Transactional(readOnly = false)
     @Override
     public long crear(DatosJuego datos) {
-        return 0;
+        JuegoEntityOrm entity = JuegoEntityOrmMapper.toEntity(datos);
+        entity = jpa.saveAndFlush(entity);
+        return entity.getIdFila();
     }
 
+    @Transactional()
     @Override
     public Optional<Juego> actualizar(long id, DatosJuego datos) {
-        return Optional.empty();
+        if (buscarPorId(id).equals(Optional.empty())) {
+            return Optional.empty();
+        }
+        JuegoEntityOrm entity = JuegoEntityOrmMapper.toEntity(datos);
+        entity.setIdFila(id);
+        jpa.saveAndFlush(entity);
+        Juego juego = JuegoEntityOrmMapper.toDomain(entity);
+        return Optional.of(juego);
     }
 
+    @Transactional()
     @Override
     public boolean eliminar(long id) {
-        return false;
+        JuegoEntityOrm juegoEntityOrm = new JuegoEntityOrm(id);
+        if (buscarPorId(id).equals(Optional.empty())) {
+            return false;
+        }
+        /*if (!jpa.existsById(id)) {
+            return false;
+        }*/
+        jpa.deleteById(id);
+        return true;
     }
 
     @Override
     public List<Juego> buscarPorNombre(String texto) {
-        return List.of();
+        List<JuegoEntityOrm> juegoEntityOrms =  jpa.findByNombre(texto);
+        return juegoEntityOrms.stream().map(JuegoEntityOrmMapper::toDomain).toList();
     }
 
     @Override

@@ -79,7 +79,13 @@ public class JuegoJdbcController {
     public ResponseEntity<?> actualizar(
             @PathVariable("id") long id,
             @RequestBody JuegoRequest request) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        DatosJuego datos = JuegoApiMapper.toDomain(request);
+        Optional<Juego> juegoOptional = juegoService.actualizar(id, datos);
+        if (juegoOptional.isEmpty()) {
+            return ResponseEntity.of(Optional.empty());
+        }
+        JuegoResponse juegoResponse = JuegoApiMapper.toApi(juegoOptional.get());
+        return ResponseEntity.of(Optional.of(juegoResponse));
     }
 
     @DeleteMapping("/{id}")
@@ -93,7 +99,7 @@ public class JuegoJdbcController {
 
     @GetMapping("/busquedas/nombre")
     public List<JuegoResponse> buscarPorNombre(@RequestParam("texto") String texto) {
-        List<Juego> listJuevos = juegoService.buscarPorNombre(texto);
+        List<Juego> listJuegos = juegoService.buscarPorNombre(texto);
         return juegoService.buscarPorNombre(texto).stream().map(JuegoApiMapper::toApi).toList();
     }
 

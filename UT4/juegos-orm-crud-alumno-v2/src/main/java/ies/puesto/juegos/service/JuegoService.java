@@ -38,7 +38,7 @@ public class JuegoService implements IJuegoService {
 
     @Override
     public Optional<Juego> actualizar(long id, DatosJuego datos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return juegoJdbcRepository.actualizar(id, datos);
     }
 
     @Override

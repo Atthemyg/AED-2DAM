@@ -14,6 +14,6 @@ public final class JuegoEntityOrmMapper {
     }
 
     public static JuegoEntityOrm toEntity(DatosJuego datos){
-        return new JuegoEntityOrm(0, datos.nombreSolicitado(), datos.categoriaSolicitada(), datos.precioSolicitado(), datos.minJugadoresSolicitado(), datos.maxJugadoresSolicitado(), datos.precioSolicitado());
+        return new JuegoEntityOrm(0, datos.nombreSolicitado(), datos.categoriaSolicitada(), datos.precioSolicitado(), datos.minJugadoresSolicitado(), datos.maxJugadoresSolicitado(), datos.duracionSolicitada());
     }
 }

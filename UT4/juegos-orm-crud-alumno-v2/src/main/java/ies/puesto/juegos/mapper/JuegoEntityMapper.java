@@ -14,6 +14,6 @@ public final class JuegoEntityMapper {
     }
 
     public static JuegoEntity toEntity(DatosJuego datos){
-        return new JuegoEntity(0, datos.nombreSolicitado(), datos.categoriaSolicitada(), datos.precioSolicitado(), datos.minJugadoresSolicitado(), datos.maxJugadoresSolicitado(), datos.precioSolicitado());
+        return new JuegoEntity(0, datos.nombreSolicitado(), datos.categoriaSolicitada(), datos.precioSolicitado(), datos.minJugadoresSolicitado(), datos.maxJugadoresSolicitado(), datos.duracionSolicitada());
     }
 }
