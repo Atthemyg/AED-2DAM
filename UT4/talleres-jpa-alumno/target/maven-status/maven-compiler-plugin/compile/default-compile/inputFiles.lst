@@ -1,0 +1,15 @@
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/TalleresApplication.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/api/TallerRequest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/api/TallerResponse.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/controller/TallerJpaController.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/entity/TallerEntity.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/mapper/TallerApiMapper.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/mapper/TallerDominioMapper.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/mapper/TallerEntityMapper.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/model/DatosTaller.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/model/Taller.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/repository/ITallerRepository.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/repository/TallerJpaRepository.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/repository/TallerSpringDataRepository.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/service/ITallerService.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/service/TallerService.java

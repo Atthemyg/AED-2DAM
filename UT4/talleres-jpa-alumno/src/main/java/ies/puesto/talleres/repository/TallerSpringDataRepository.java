@@ -14,10 +14,11 @@ import java.util.List;
  */
 public interface TallerSpringDataRepository extends JpaRepository<TallerEntity, Long> {
 
-    @Query("SELECT t FROM TallerEntity t WHERE locate(:texto, t.nombre) > 0 ORDER BY t.id ASC")
+    @Query("SELECT t FROM TallerEntity t WHERE locate(lower(:texto), lower(t.nombre)) > 0 ORDER BY t.id ASC")
     List<TallerEntity> buscarPorNombreLiteral(@Param("texto") String texto);
 
-    @Query("SELECT t FROM TallerEntity t WHERE t.categoria = :categoria AND t.duracionMinutos <= :maxMinutos "
+    @Query("SELECT t FROM TallerEntity t WHERE lower(t.categoria) = lower(:categoria) "
+            + "AND t.duracionMinutos <= :maxMinutos "
             + "ORDER BY t.duracionMinutos ASC, t.id ASC")
     List<TallerEntity> buscarPorCategoriaYDuracion(@Param("categoria") String categoria,
                                                    @Param("maxMinutos") int maxMinutos);

@@ -1,0 +1,9 @@
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/TalleresApiTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/controller/TallerJpaControllerTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/mapper/TallerApiMapperTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/mapper/TallerDominioMapperTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/mapper/TallerEntityMapperTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/repository/TallerJpaRepositoryTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/repository/TallerJpaRepositoryUnitTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/service/TallerServiceTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/talleres-jpa-alumno/src/test/java/ies/puesto/talleres/soporte/TalleresPrueba.java
