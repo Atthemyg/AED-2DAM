@@ -1,0 +1,9 @@
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/SalasApiTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/controller/SalaJpaControllerTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/mapper/SalaApiMapperTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/mapper/SalaDominioMapperTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/mapper/SalaEntityMapperTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/repository/SalaJpaRepositoryTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/repository/SalaJpaRepositoryUnitTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/service/SalaServiceTest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/test/java/ies/puesto/salas/soporte/SalasPrueba.java

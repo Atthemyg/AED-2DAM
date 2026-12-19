@@ -1,0 +1,15 @@
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/SalasApplication.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/api/SalaRequest.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/api/SalaResponse.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/controller/SalaJpaController.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/entity/SalaEntity.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/mapper/SalaApiMapper.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/mapper/SalaDominioMapper.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/mapper/SalaEntityMapper.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/model/DatosSala.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/model/Sala.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/repository/ISalaRepository.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/repository/SalaJpaRepository.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/repository/SalaSpringDataRepository.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/service/ISalaService.java
+/home/usuario/2DAM-REPOS/AED-2DAM/UT4/salas-escape-jpa-alumno/src/main/java/ies/puesto/salas/service/SalaService.java
